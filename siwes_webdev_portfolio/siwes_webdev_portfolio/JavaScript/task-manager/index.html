@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main><h1>Task Manager</h1><p class="muted">Add, complete, edit and remove tasks. Tasks persist in this browser.</p>
+<form id="task-form" class="row"><input id="task-input" placeholder="What needs to be done?" required maxlength="100"><button>Add task</button></form>
+<p id="count" class="muted"></p><ul id="tasks" style="list-style:none;padding:0"></ul><button id="clear" class="secondary">Clear completed</button></main>
+
+
+<script src="app.js" defer></script>
+</body>
+</html>
